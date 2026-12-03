@@ -5,18 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="03lTF4XaeidNKgVjwtvvbZ0MkL_S6mL3YicYa8F2VHU" />
   <title>Piksel Çam Ağacı</title>
-  <meta name="description" content="Piksel Çam Ağacı is a cozy 8-bit New Year mobile app where friends customize pixel avatars, take a 10-question friendship quiz, decorate pine trees, and exchange time-locked notes that unlock on January 1 at 00:00." />
+  <meta name="application-name" content="Piksel Çam Ağacı" />
+  <meta name="description" content="Piksel Çam Ağacı is a public mobile app overview for a cozy 8-bit New Year social experience featuring layered pixel avatars, a 10-question friendship quiz, shared pine tree decorating, January 1 time-locked notes, personal 8-bit rooms, live Istanbul weather themes, and iOS and Android widgets." />
+  <meta property="og:title" content="Piksel Çam Ağacı" />
+  <meta property="og:site_name" content="Piksel Çam Ağacı" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://denizersineser-source.github.io/pikselcamagaci/" />
+  <meta property="og:description" content="Explore Piksel Çam Ağacı: 8-bit pixel avatars, 10-question friendship quizzes, New Year pine tree ornaments, January 1 midnight time-locked notes, cozy pixel rooms, and Lock Screen widgets." />
   <style>
     :root {
-      --bg: #f7f9f8;
+      --bg: #f6f8f7;
       --surface: #ffffff;
-      --text: #14261c;
-      --muted: #4b5e53;
-      --border: #dce5df;
-      --pine: #1f5c3a;
-      --pine-soft: #eaf3ed;
-      --gold: #9a6b16;
-      --gold-soft: #fbf5e8;
+      --surface-alt: #f0f5f2;
+      --text: #13251b;
+      --muted: #465b4f;
+      --border: #d8e3dc;
+      --pine: #1b5736;
+      --pine-dark: #144228;
+      --pine-soft: #e7f2eb;
+      --gold: #8c5e10;
+      --gold-soft: #fbf4e4;
       --radius: 14px;
     }
 
@@ -44,7 +52,7 @@
     }
 
     .container {
-      max-width: 920px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -67,23 +75,21 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      font-size: 1.1rem;
+      font-size: 1.12rem;
       font-weight: 700;
       color: var(--text);
     }
 
-    .brand-mark {
+    .brand-icon {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
       background: var(--pine);
       color: #ffffff;
-      font-size: 0.95rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
+      flex-shrink: 0;
     }
 
     .nav-links {
@@ -91,18 +97,19 @@
       align-items: center;
       gap: 20px;
       font-size: 0.95rem;
+      flex-wrap: wrap;
     }
 
     main {
-      padding: 40px 0 56px;
+      padding: 40px 0 60px;
     }
 
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 36px 32px;
-      margin-bottom: 28px;
+      padding: 38px 34px;
+      margin-bottom: 32px;
     }
 
     .badge {
@@ -118,17 +125,17 @@
     }
 
     h1 {
-      margin: 0 0 12px;
-      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
-      line-height: 1.2;
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 3.8vw, 2.65rem);
+      line-height: 1.18;
       color: var(--text);
     }
 
     .hero p {
-      margin: 0 0 20px;
-      font-size: 1.06rem;
+      margin: 0 0 16px;
+      font-size: 1.04rem;
       color: var(--muted);
-      max-width: 70ch;
+      max-width: 72ch;
     }
 
     .hero-actions {
@@ -136,19 +143,20 @@
       flex-wrap: wrap;
       gap: 12px;
       align-items: center;
+      margin-top: 22px;
     }
 
     .btn-primary {
       display: inline-block;
       background: var(--pine);
       color: #ffffff;
-      padding: 10px 18px;
+      padding: 11px 18px;
       border-radius: 10px;
       font-size: 0.95rem;
     }
 
     .btn-primary:hover {
-      background: #18492e;
+      background: var(--pine-dark);
       text-decoration: none;
     }
 
@@ -156,20 +164,66 @@
       display: inline-block;
       background: var(--pine-soft);
       color: var(--pine);
-      padding: 10px 18px;
+      padding: 11px 18px;
       border-radius: 10px;
       font-size: 0.95rem;
     }
 
+    .section {
+      margin-top: 38px;
+    }
+
     .section-title {
-      font-size: 1.35rem;
-      margin: 36px 0 16px;
+      font-size: 1.45rem;
+      margin: 0 0 8px;
       color: var(--text);
     }
 
-    .grid {
+    .section-lead {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 72ch;
+    }
+
+    .steps-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .step-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.03rem;
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
       gap: 16px;
     }
 
@@ -182,7 +236,7 @@
 
     .card h3 {
       margin: 0 0 8px;
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       color: var(--text);
     }
 
@@ -194,8 +248,8 @@
 
     .pill {
       display: inline-block;
-      background: var(--gold-soft);
-      color: var(--gold);
+      background: var(--pine-soft);
+      color: var(--pine);
       font-size: 0.78rem;
       font-weight: 700;
       padding: 3px 9px;
@@ -203,48 +257,59 @@
       margin-bottom: 10px;
     }
 
-    .transparency {
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
       background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+    }
+
+    .faq-item h3 {
+      margin: 0 0 8px;
+      font-size: 1.04rem;
+      color: var(--text);
+    }
+
+    .faq-item p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .privacy-callout {
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       border-left: 4px solid var(--pine);
       border-radius: var(--radius);
-      padding: 26px 28px;
-      margin-top: 32px;
+      padding: 24px 26px;
+      margin-top: 36px;
     }
 
-    .transparency h2 {
-      margin: 0 0 10px;
+    .privacy-callout h2 {
+      margin: 0 0 8px;
       font-size: 1.25rem;
     }
 
-    .transparency p {
-      margin: 0 0 12px;
+    .privacy-callout p {
+      margin: 0 0 10px;
       color: var(--muted);
-      font-size: 0.97rem;
+      font-size: 0.96rem;
     }
 
-    .scopes {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 14px 0;
-    }
-
-    .scope-tag {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.85rem;
-      background: var(--pine-soft);
-      color: var(--pine);
-      padding: 4px 10px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
+    .privacy-callout p:last-child {
+      margin-bottom: 0;
     }
 
     footer {
       border-top: 1px solid var(--border);
       background: var(--surface);
-      padding: 24px 0;
-      font-size: 0.9rem;
+      padding: 26px 0;
+      font-size: 0.92rem;
       color: var(--muted);
     }
 
@@ -260,8 +325,8 @@
       .hero {
         padding: 26px 20px;
       }
-      .transparency {
-        padding: 22px 20px;
+      .faq-item, .privacy-callout {
+        padding: 18px;
       }
     }
   </style>
@@ -270,91 +335,185 @@
   <header>
     <div class="container nav">
       <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true">8B</span>
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" role="img" aria-label="Pine tree icon">
+            <rect x="7" y="1" width="2" height="2" />
+            <rect x="5" y="3" width="6" height="2" />
+            <rect x="3" y="5" width="10" height="2" />
+            <rect x="4" y="7" width="8" height="2" />
+            <rect x="2" y="9" width="12" height="2" />
+            <rect x="7" y="11" width="2" height="4" />
+          </svg>
+        </span>
         <span>Piksel Çam Ağacı</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#how-it-works">How It Works</a>
         <a href="#features">Features</a>
-        <a href="#google-signin">Google Sign-In</a>
+        <a href="#faq">FAQ</a>
         <a href="./privacy.html">Privacy Policy</a>
-        <a href="mailto:koinuss85@gmail.com">Contact</a>
+        <a href="mailto:koinuss85@gmail.com">Support</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <span class="badge">8-Bit New Year Social App</span>
+      <span class="badge">8-Bit New Year Mobile Application</span>
       <h1>Piksel Çam Ağacı</h1>
       <p>
-        Piksel Çam Ağacı is a cozy 8-bit pixel art mobile application built for friends celebrating the New Year together. Customize your pixel character, answer a 10-question friendship quiz, decorate a shared pine tree in your personal 8-bit room, and leave heartfelt ornament notes that stay time-locked until January 1 at 00:00.
+        Piksel Çam Ağacı is a cozy 8-bit pixel art mobile app built for close friends counting down to the New Year together on iOS and Android. Instead of noisy social feeds, Piksel Çam Ağacı gives each friend a warm digital living room with a pixel pine tree ready to be decorated together throughout December.
+      </p>
+      <p>
+        Design a layered retro character, complete a playful 10-question friendship quiz, hang handcrafted ornaments on mutual friends' trees, and seal personal notes that remain time-locked until midnight on January 1 at 00:00.
       </p>
       <div class="hero-actions">
-        <a class="btn-primary" href="./privacy.html">Read Privacy Policy</a>
-        <a class="btn-secondary" href="mailto:koinuss85@gmail.com">Support: koinuss85@gmail.com</a>
+        <a class="btn-primary" href="#features">Explore App Features</a>
+        <a class="btn-secondary" href="./privacy.html">Read Privacy Policy</a>
       </div>
     </section>
 
-    <section id="features">
-      <h2 class="section-title">What Piksel Çam Ağacı Offers</h2>
-      <div class="grid">
-        <article class="card">
-          <span class="pill">Avatars</span>
-          <h3>Custom 8-Bit Pixel Art Avatars</h3>
+    <section id="how-it-works" class="section">
+      <h2 class="section-title">How Piksel Çam Ağacı Works</h2>
+      <p class="section-lead">
+        Built around meaningful seasonal rituals, Piksel Çam Ağacı turns the weeks before New Year's Eve into a calm, collaborative pixel celebration among trusted friends.
+      </p>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">Step 1</span>
+          <h3>Craft Your 8-Bit Identity</h3>
           <p>
-            Create your own retro pixel character with custom outfits and accessories inside a living 8-bit scene.
+            Build a custom pixel character in the layered avatar studio and personalize your cozy 8-bit room with festive lighting and seasonal decor.
+          </p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">Step 2</span>
+          <h3>Connect via Friendship Quiz</h3>
+          <p>
+            Answer a lighthearted 10-question friendship quiz and connect with mutual friends using private invite codes so only people you approve can visit your tree.
+          </p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">Step 3</span>
+          <h3>Decorate &amp; Seal Time-Locked Notes</h3>
+          <p>
+            Visit friends' rooms to hang custom ornaments on their pine trees. Every ornament holds a personal New Year message locked by the server until midnight.
+          </p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">Step 4</span>
+          <h3>Unlock Together on January 1</h3>
+          <p>
+            Follow the live countdown on your phone's Lock Screen or Home Screen widget. When January 1 at 00:00 arrives, every sealed note opens for you to read.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2 class="section-title">Core Features of Piksel Çam Ağacı</h2>
+      <p class="section-lead">
+        Every screen in Piksel Çam Ağacı combines crisp 8-bit procedural pixel artwork with native mobile polish and privacy-first architecture.
+      </p>
+      <div class="features-grid">
+        <article class="card">
+          <span class="pill">Avatar Studio</span>
+          <h3>Layered 8-Bit Pixel Avatar Studio</h3>
+          <p>
+            Customize hair, skin tones, cozy winter sweaters, scarves, hats, and festive accessories. Your character walks around your room with smooth four-frame retro sprite animations.
           </p>
         </article>
 
         <article class="card">
-          <span class="pill">Friends</span>
+          <span class="pill">Social Quiz</span>
           <h3>10-Question Friendship Quiz</h3>
           <p>
-            Connect with mutual friends through a lighthearted 10-question quiz to discover shared favorites and seasonal habits.
+            Share your favorite winter drinks, midnight traditions, and New Year wishes through a curated 10-question quiz that sparks conversation with mutual friends.
           </p>
         </article>
 
         <article class="card">
           <span class="pill">Pine Tree</span>
-          <h3>Interactive Tree Decorating</h3>
+          <h3>Interactive New Year Pine Tree Decorating</h3>
           <p>
-            Hang pixel ornaments on your friends' pine trees and arrange festive lights and gifts around the room.
+            Choose from classic baubles, star toppers, pixel ribbons, and glowing lights to decorate your own tree or leave thoughtful gifts on a friend's pine tree.
           </p>
         </article>
 
         <article class="card">
           <span class="pill">Time-Lock</span>
-          <h3>January 1 Time-Locked Notes</h3>
+          <h3>January 1 at 00:00 Time-Locked Notes</h3>
           <p>
-            Every ornament carries a personal note that remains sealed at the database level until January 1 at 00:00 (Europe/Istanbul).
+            Messages attached to ornaments are enforced by PostgreSQL Row Level Security and remain sealed until the official unlock moment at January 1, 00:00 (Europe/Istanbul, UTC+3).
           </p>
         </article>
 
         <article class="card">
-          <span class="pill">Spaces &amp; Widgets</span>
-          <h3>Personal 8-Bit Rooms &amp; Widgets</h3>
+          <span class="pill">Pixel Spaces</span>
+          <h3>Personal 8-Bit Rooms</h3>
           <p>
-            Enjoy a cozy pixel room shaped by local weather and time of day, paired with Lock Screen and Home Screen New Year countdown widgets.
+            Each member has an intimate 8-bit room featuring a fireplace glow, animated window sky, and pixel tree canvas tailored to the winter season.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="pill">Atmosphere</span>
+          <h3>Live Istanbul Weather Theme</h3>
+          <p>
+            Room window skies, snowfall, rain, and warm daylight palettes dynamically adapt to real-time Istanbul weather conditions and solar phases using keyless public forecasts.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="pill">Mobile Widgets</span>
+          <h3>iOS &amp; Android Countdown Widgets</h3>
+          <p>
+            Keep the New Year countdown close at a glance with iOS Lock Screen Live Activities, WidgetKit Home Screen cards, and Android Lock Screen and Glance widgets.
           </p>
         </article>
       </div>
     </section>
 
-    <section id="google-signin" class="transparency">
-      <h2>Google Sign-In &amp; Data Transparency</h2>
-      <p>
-        <strong>Piksel Çam Ağacı</strong> uses Google Sign-In strictly for secure user authentication and account identification. When you sign in, the application requests only standard, non-sensitive identity scopes:
-      </p>
-      <div class="scopes" aria-label="Requested Google OAuth scopes">
-        <span class="scope-tag">openid</span>
-        <span class="scope-tag">email</span>
-        <span class="scope-tag">profile</span>
+    <section id="faq" class="section">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>Who can view my room, tree, and ornament notes in Piksel Çam Ağacı?</h3>
+          <p>
+            Your space is private to you and your approved mutual friends. Public strangers cannot browse your profile, view your tree, or read any ornament notes.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Can time-locked notes be opened before January 1 at 00:00?</h3>
+          <p>
+            No. The January 1 at 00:00 (UTC+3) unlock timestamp is enforced directly at the database level so sealed notes stay unread until midnight arrives, and remain visible only to the sender and recipient afterward.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Why does Piksel Çam Ağacı use Google authentication in the mobile app?</h3>
+          <p>
+            Google account authentication provides a fast, passwordless way to verify your identity inside the mobile app. Piksel Çam Ağacı requests only the standard identity scopes (openid, email, and profile) and never accesses Gmail, Drive, Calendar, Contacts, or Photos.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>How can I delete my account or contact support?</h3>
+          <p>
+            You can review our full data handling practices in the <a href="./privacy.html">Privacy Policy</a> or write directly to <a href="mailto:koinuss85@gmail.com">koinuss85@gmail.com</a> to request complete deletion of your account and all stored data within 7 days.
+          </p>
+        </article>
       </div>
+    </section>
+
+    <section class="privacy-callout">
+      <h2>Privacy &amp; Contact Information</h2>
       <p>
-        These scopes are used solely to verify your identity, create your profile, and keep your 8-bit room, friend connections, and tree ornaments synced across sessions. Piksel Çam Ağacı never requests access to Gmail, Google Drive, Calendar, Contacts, or any other Google Workspace data, and never sells personal data to third parties.
+        Piksel Çam Ağacı is committed to minimal data collection, strict database security, zero advertising, and zero sale of personal data.
       </p>
       <p>
-        Learn full details in our <a href="./privacy.html">Privacy Policy</a>, or contact us at <a href="mailto:koinuss85@gmail.com">koinuss85@gmail.com</a>.
+        Read our complete <a href="./privacy.html">Privacy Policy</a> or reach the developer of Piksel Çam Ağacı anytime at <a href="mailto:koinuss85@gmail.com">koinuss85@gmail.com</a>.
       </p>
     </section>
   </main>
